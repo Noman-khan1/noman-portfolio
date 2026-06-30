@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noman Khan | Backend Engineer</title>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --dark: #0f172a;
+            --light: #f8fafc;
+            --gray: #64748b;
+            --bg: #ffffff;
+            --card-bg: #f1f5f9;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', system-ui, sans-serif; }
+        
+        body { background: var(--bg); color: var(--dark); line-height: 1.6; }
+        
+        .container { max-width: 900px; margin: 0 auto; padding: 2rem; }
+        
+        /* Header */
+        header { text-align: center; padding: 4rem 0; border-bottom: 1px solid #e2e8f0; }
+        h1 { font-size: 2.5rem; margin-bottom: 0.5rem; color: var(--dark); }
+        .subtitle { color: var(--primary); font-weight: 600; font-size: 1.2rem; margin-bottom: 1rem; }
+        .contact-info { display: flex; justify-content: center; gap: 1.5rem; flex-wrap: wrap; color: var(--gray); font-size: 0.9rem; }
+        .contact-info a { color: var(--primary); text-decoration: none; font-weight: 500; }
+        .contact-info a:hover { text-decoration: underline; }
+
+        /* Sections */
+        section { margin: 3rem 0; }
+        h2 { font-size: 1.8rem; border-left: 4px solid var(--primary); padding-left: 1rem; margin-bottom: 1.5rem; color: var(--dark); }
+        
+        /* About */
+        .about-text { font-size: 1.1rem; color: var(--gray); }
+
+        /* Experience */
+        .job { margin-bottom: 2rem; }
+        .job-header { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 0.5rem; flex-wrap: wrap; }
+        .role { font-size: 1.2rem; font-weight: 700; color: var(--dark); }
+        .company { color: var(--primary); font-weight: 600; }
+        .date { color: var(--gray); font-size: 0.9rem; }
+        .job ul { list-style: none; margin-top: 1rem; }
+        .job li { position: relative; padding-left: 1.5rem; margin-bottom: 0.8rem; color: #334155; }
+        .job li::before { content: "•"; color: var(--primary); font-weight: bold; position: absolute; left: 0; }
+        .highlight { font-weight: 600; color: var(--dark); }
+
+        /* Skills Grid */
+        .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; }
+        .skill-card { background: var(--card-bg); padding: 1rem; border-radius: 8px; }
+        .skill-card h3 { font-size: 1rem; margin-bottom: 0.5rem; color: var(--dark); }
+        .skill-card p { font-size: 0.9rem; color: var(--gray); }
+
+        /* Achievements */
+        .achievements li { margin-bottom: 0.5rem; color: #334155; }
+
+        /* Footer */
+        footer { text-align: center; padding: 2rem; color: var(--gray); font-size: 0.9rem; border-top: 1px solid #e2e8f0; margin-top: 4rem; }
+
+        @media (max-width: 600px) {
+            h1 { font-size: 2rem; }
+            .job-header { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Noman Khan</h1>
+        <div class="subtitle">Backend Engineer | High-Throughput Systems Specialist</div>
+        <div class="contact-info">
+            <a href="tel:+917011009682">+91-7011009682</a>
+            <a href="mailto:nomankhan5251@gmail.com">nomankhan5251@gmail.com</a>
+            <a href="https://leetcode.com" target="_blank">LeetCode</a>
+            <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+        </div>
+    </header>
+
+    <section>
+        <h2>About Me</h2>
+        <p class="about-text">
+            Motivated Backend Engineer with 2+ years of experience at <strong>Myntra</strong>, specializing in high-throughput distributed systems, search optimization, and dynamic filtering architectures. Expert in <strong>Java, Spring Boot</strong>, and real-time streaming using <strong>Apache Kafka, Storm, and Spark</strong>. Adept at streamlining cloud infrastructure on Kubernetes to cut costs and maximize system resilience.
+        </p>
+    </section>
+
+    <section>
+        <h2>Experience</h2>
+        <div class="job">
+            <div class="job-header">
+                <div>
+                    <span class="role">Software Engineer (Backend)</span> @ <span class="company">Myntra</span>
+                </div>
+                <span class="date">July 2024 – Present</span>
+            </div>
+            <ul>
+                <li>Engineered search personalization systems via device-ID tracking, eliminating high-latency lookups and delivering a <span class="highlight">111 bps revenue increase</span> per user.</li>
+                <li>Designed a semantic query-rewriting module to resolve unoptimized search inputs, boosting discoverability by <span class="highlight">21.69 bps</span>.</li>
+                <li>Built a hierarchical facet navigation system, driving a <span class="highlight">30.09 bps</span> increase in revenue per user by streamlining product discovery.</li>
+                <li>Developed a bottom navigation filter system, boosting revenue per user by <span class="highlight">55.58 bps</span>.</li>
+                <li>Designed high-throughput, event-driven data pipelines using <strong>CDC, Kafka, and Storm</strong> for sub-second cross-service synchronization.</li>
+                <li>Migrated core services from Java 8 to <strong>Java 17</strong>, eliminating GC latency bottlenecks and achieving zero-downtime rollouts.</li>
+                <li>Owned migration of scheduled workloads from legacy VMs to <strong>Kubernetes on GCP</strong>, maximizing durability via Prometheus/Grafana monitoring.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <h2>Technical Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <h3>Languages</h3>
+                <p>Java, C++, SQL</p>
+            </div>
+            <div class="skill-card">
+                <h3>Backend & Streaming</h3>
+                <p>Spring Boot, Apache Kafka, Storm, Spark, Databricks, APIs</p>
+            </div>
+            <div class="skill-card">
+                <h3>Database & Data</h3>
+                <p>Solr, Redis, MySQL, CDC (Change Data Capture)</p>
+            </div>
+            <div class="skill-card">
+                <h3>Cloud & Monitoring</h3>
+                <p>Kubernetes, GCP, Azure, Prometheus, Grafana</p>
+            </div>
+            <div class="skill-card">
+                <h3>Tools</h3>
+                <p>Git, GitHub, Postman, IntelliJ IDEA</p>
+            </div>
+            <div class="skill-card">
+                <h3>Fundamentals</h3>
+                <p>DSA, OOPs, OS, CN, DBMS</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Achievements</h2>
+        <ul class="achievements">
+            <li>🏆 <strong>Make It Happen Award</strong>: Honored by Myntra leadership for exceptional technical execution in deploying core personalization services.</li>
+            <li>🚀 <strong>Leadership Recognition</strong>: Recognized by VP & CTO for successful deployment of services significantly reducing disk space usage.</li>
+            <li>🥈 <strong>Airtel IQ Hackathon 2022</strong>: Advanced to Round 2, ranking ahead of 1,048+ teams.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Education</h2>
+        <div class="job">
+            <div class="job-header">
+                <span class="role">B.Tech in Information Technology</span>
+                <span class="date">2020 – 2024</span>
+            </div>
+            <p class="company">Delhi Technological University</p>
+            <p>CGPA: 8.53</p>
+        </div>
+        <div class="job">
+            <div class="job-header">
+                <span class="role">CBSE Class 12</span>
+                <span class="date">2017 – 2018</span>
+            </div>
+            <p class="company">H.M.D.A.V. Senior Secondary School</p>
+            <p>Percentage: 80.4%</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Noman Khan. Built for impact.</p>
+    </footer>
+</div>
+
+</body>
+</html>
